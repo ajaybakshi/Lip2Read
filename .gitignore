@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv_lip2read/
+*.egg-info/
+
+# Machine Learning
+data/raw/GRID/
+*.h5
+*.hdf5
+models/*.keras
+models/*.h5
+
+# IDE
+.vscode/
+.DS_Store
+*.swp
+
+# Temp files
+*.log
+temp/
+tmp/
